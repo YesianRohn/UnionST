@@ -2,7 +2,8 @@
 
 <a href='https://arxiv.org/abs/2602.06450'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
 <a href='https://huggingface.co/Yesianrohn/UnionST-Models'><img src='https://img.shields.io/badge/Ckpt-Huggingface-yellow'></a> 
-<a href='https://huggingface.co/datasets/Yesianrohn/UnionST'><img src='https://img.shields.io/badge/Data-Huggingface-purple'></a>
+<a href='https://huggingface.co/datasets/Yesianrohn/UnionST'><img src='https://img.shields.io/badge/Data-Huggingface-purple'></a>  
+
 [![Papers with Code: SOTA on CUTE80](https://paperswithcode.co/api/v1/papers/2602.06450/leaderboard-badge.svg?eval=14711&live=1)](https://paperswithcode.co/benchmark/cute80?task=scene-text-recognition&eval=14711) [![Papers with Code: SOTA on IC13](https://paperswithcode.co/api/v1/papers/2602.06450/leaderboard-badge.svg?eval=14708&live=1)](https://paperswithcode.co/benchmark/ic13?task=scene-text-recognition&eval=14708) [![Papers with Code: SOTA on SVT](https://paperswithcode.co/api/v1/papers/2602.06450/leaderboard-badge.svg?eval=14707&live=1)](https://paperswithcode.co/benchmark/svt?task=scene-text-recognition&eval=14707) [![Papers with Code: SOTA on Union14M-Benchmark](https://paperswithcode.co/api/v1/papers/2602.06450/leaderboard-badge.svg?eval=14712&live=1)](https://paperswithcode.co/benchmark/union14m-benchmark?task=scene-text-recognition&eval=14712) [![Papers with Code: #2 on IC15](https://paperswithcode.co/api/v1/papers/2602.06450/leaderboard-badge.svg?eval=14709&live=1)](https://paperswithcode.co/benchmark/ic15?task=scene-text-recognition&eval=14709) [![Papers with Code: #2 on SVTP](https://paperswithcode.co/api/v1/papers/2602.06450/leaderboard-badge.svg?eval=14710&live=1)](https://paperswithcode.co/benchmark/svtp?task=scene-text-recognition&eval=14710)
 
 Official data synthesis code of the paper *"What’s Wrong with Synthetic Data for Scene Text Recognition? A Strong Synthetic Engine with Diverse Simulations and Self-Evolution"*.
